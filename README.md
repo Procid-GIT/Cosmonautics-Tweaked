@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="logo.png" alt="Create Cosmonautics" width="800">
+  <img src="minecraft_title.png" alt="cosmonautics-reimagined" width="800">
 </p>
 
 # Create: Cosmonautics
