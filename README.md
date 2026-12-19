@@ -2,7 +2,7 @@
   <img src="minecraft_title.png" alt="cosmonautics-reimagined" width="800">
 </p>
 
-# Create: Cosmonautics
+# Create: Cosmonautics Tweaked
 
 <p align="center">
   <a href="https://modrinth.com/project/micg1iTH" target="_blank">
@@ -22,7 +22,7 @@
   </a>
 </p>
 
-**Create: Cosmonautics** is a high-fidelity industrial-aerospace expansion for the **Create Aeronautics** mod. It enables the construction of physics-driven launch vehicles, orbital stations, and interstellar exploration systems.
+**Create: Cosmonautics Tweaked** is a continuation of the development of **Create: Cosmonautics**, a high-fidelity industrial-aerospace expansion for the **Create Aeronautics** mod. It enables the construction of physics-driven launch vehicles, orbital stations, and interstellar exploration systems.  The tweaked version aims to add new features, improvements, and other things due to an announcement in their discord they were winding down the development of the original Cosmonautics and shifting their focus onto Cosmonautics 2, a standalone separate addon for Minecraft 27.2, and Cosmonautics Reimagined, a backport of that but with create compatibility, but even though making a fork of the original Create Cosmonautics to serve the purpose of Reimagined may seem redundant, Cosmonautics Reimagined hasn't been written yet, and still is in development, and there is no public repo for it, so this is just a mod to maintain Cosmonautics in the meantime for players wanting to continue playing Cosmonautics with new features.  This acts as a drop-in replacement for Cosmonautics.
 
 Featuring dynamic rigid body physics, the mod integrates mechanics such as thrust-to-weight ratios, center of mass alignment, and atmospheric drag, providing an immersive aerospace experience within the Minecraft ecosystem.
 
